@@ -1,0 +1,129 @@
+{
+  "name": "Solar System (Real Data)",
+  "description": "Real exoplanet system from NASA archive: 4 planets",
+  "data_source": "NASA Exoplanet Archive",
+  "citation": "https://exoplanetarchive.ipac.caltech.edu",
+  "simulation": {
+    "resolution": 64,
+    "dt": 0.016,
+    "total_frames": 600,
+    "num_test_particles": 4
+  },
+  "real_system": {
+    "name": "Solar System",
+    "star": {
+      "mass": 1.0,
+      "radius": 1.0
+    },
+    "planets": [
+      {
+        "name": "Mercury",
+        "period_days": 88,
+        "semimajor_au": 0.387,
+        "mass_earth": 0.055,
+        "radius_earth": 0.383
+      },
+      {
+        "name": "Venus",
+        "period_days": 225,
+        "semimajor_au": 0.723,
+        "mass_earth": 0.815,
+        "radius_earth": 0.949
+      },
+      {
+        "name": "Earth",
+        "period_days": 365,
+        "semimajor_au": 1.0,
+        "mass_earth": 1.0,
+        "radius_earth": 1.0
+      },
+      {
+        "name": "Mars",
+        "period_days": 687,
+        "semimajor_au": 1.524,
+        "mass_earth": 0.107,
+        "radius_earth": 0.532
+      }
+    ]
+  },
+  "sim_bodies": [
+    {
+      "name": "Solar System (Star)",
+      "mass": 1.0,
+      "radius": 0,
+      "speed": 0,
+      "color": "yellow"
+    },
+    {
+      "name": "Mercury",
+      "mass": 0.055,
+      "radius": 3.096,
+      "speed": 26.07878901644709,
+      "color": "#8B4513",
+      "real_data": {
+        "name": "Mercury",
+        "period_days": 88,
+        "semimajor_au": 0.387,
+        "mass_earth": 0.055,
+        "radius_earth": 0.383
+      }
+    },
+    {
+      "name": "Venus",
+      "mass": 0.815,
+      "radius": 5.784,
+      "speed": 10.199704148654861,
+      "color": "#CD853F",
+      "real_data": {
+        "name": "Venus",
+        "period_days": 225,
+        "semimajor_au": 0.723,
+        "mass_earth": 0.815,
+        "radius_earth": 0.949
+      }
+    },
+    {
+      "name": "Earth",
+      "mass": 1.0,
+      "radius": 8.0,
+      "speed": 6.287488858759846,
+      "color": "#4169E1",
+      "real_data": {
+        "name": "Earth",
+        "period_days": 365,
+        "semimajor_au": 1.0,
+        "mass_earth": 1.0,
+        "radius_earth": 1.0
+      }
+    },
+    {
+      "name": "Mars",
+      "mass": 0.107,
+      "radius": 12.192,
+      "speed": 3.3405144591664397,
+      "color": "#DC143C",
+      "real_data": {
+        "name": "Mars",
+        "period_days": 687,
+        "semimajor_au": 1.524,
+        "mass_earth": 0.107,
+        "radius_earth": 0.532
+      }
+    }
+  ],
+  "probes": [
+    {
+      "position": [
+        32,
+        32,
+        0
+      ],
+      "name": "Center"
+    }
+  ],
+  "output": {
+    "export_data": true,
+    "show_diagnostics": false,
+    "update_interval": 30
+  }
+}

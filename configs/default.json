@@ -1,0 +1,22 @@
+{
+  "name": "Default Scenario",
+  "description": "Standard spacetime simulation",
+  "simulation": {
+    "resolution": 64,
+    "dt": 0.016,
+    "total_frames": 400,
+    "num_test_particles": 8
+  },
+  "probes": [
+    {"position": [32, 32, 0], "name": "Center"},
+    {"position": [16, 32, 0], "name": "West"},
+    {"position": [48, 32, 0], "name": "East"},
+    {"position": [32, 16, 0], "name": "North"},
+    {"position": [32, 48, 0], "name": "South"}
+  ],
+  "output": {
+    "export_data": true,
+    "show_diagnostics": true,
+    "update_interval": 20
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "High Resolution",
+  "description": "Detailed simulation with more particles",
+  "simulation": {
+    "resolution": 128,
+    "dt": 0.008,
+    "total_frames": 800,
+    "num_test_particles": 16
+  },
+  "probes": [
+    {"position": [64, 64, 0], "name": "Center"},
+    {"position": [32, 64, 0], "name": "West"},
+    {"position": [96, 64, 0], "name": "East"}
+  ],
+  "output": {
+    "export_data": true,
+    "show_diagnostics": false,
+    "update_interval": 40
+  }
+}

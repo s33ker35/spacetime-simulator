@@ -1,0 +1,276 @@
+{
+  "name": "Kepler-90 (Real Data)",
+  "description": "Real exoplanet system from NASA archive: 11 planets",
+  "data_source": "NASA Exoplanet Archive",
+  "citation": "https://exoplanetarchive.ipac.caltech.edu",
+  "simulation": {
+    "resolution": 64,
+    "dt": 0.016,
+    "total_frames": 600,
+    "num_test_particles": 4
+  },
+  "real_system": {
+    "name": "Kepler-90",
+    "star": {
+      "mass": 0.95,
+      "radius": 0.93
+    },
+    "planets": [
+      {
+        "name": "Kepler-902 b",
+        "period_days": 40.1099547,
+        "semimajor_au": 0.223,
+        "mass_earth": 6.99,
+        "radius_earth": 2.54
+      },
+      {
+        "name": "Kepler-907 b",
+        "period_days": 15.86621821,
+        "semimajor_au": 0.1225,
+        "mass_earth": 1.87,
+        "radius_earth": 1.2
+      },
+      {
+        "name": "Kepler-901 b",
+        "period_days": 3.517494394,
+        "semimajor_au": 0.0378,
+        "mass_earth": 2.45,
+        "radius_earth": 1.37
+      },
+      {
+        "name": "Kepler-900 b",
+        "period_days": 6.9913086,
+        "semimajor_au": 0.0679,
+        "mass_earth": 4.98,
+        "radius_earth": 2.08
+      },
+      {
+        "name": "Kepler-903 b",
+        "period_days": 10.3507721,
+        "semimajor_au": 0.09081,
+        "mass_earth": 4.7,
+        "radius_earth": 2.01
+      },
+      {
+        "name": "Kepler-904 b",
+        "period_days": 3.021668632,
+        "semimajor_au": 0.0417,
+        "mass_earth": 3.78,
+        "radius_earth": 1.77
+      },
+      {
+        "name": "Kepler-906 b",
+        "period_days": 41.6979976,
+        "semimajor_au": 0.22363,
+        "mass_earth": 5.1,
+        "radius_earth": 2.11
+      },
+      {
+        "name": "Kepler-903 c",
+        "period_days": 62.9228557,
+        "semimajor_au": 0.30249,
+        "mass_earth": 6.94,
+        "radius_earth": 2.53
+      },
+      {
+        "name": "Kepler-908 b",
+        "period_days": 1.340597468,
+        "semimajor_au": 0.02526,
+        "mass_earth": 1.98,
+        "radius_earth": 1.22
+      },
+      {
+        "name": "Kepler-909 b",
+        "period_days": 13.93290318,
+        "semimajor_au": 0.11873,
+        "mass_earth": 2.76,
+        "radius_earth": 1.47
+      },
+      {
+        "name": "Kepler-905 b",
+        "period_days": 5.082746517,
+        "semimajor_au": 0.05689,
+        "mass_earth": 2.57,
+        "radius_earth": 1.41
+      }
+    ]
+  },
+  "sim_bodies": [
+    {
+      "name": "Kepler-90 (Star)",
+      "mass": 0.95,
+      "radius": 0,
+      "speed": 0,
+      "color": "yellow"
+    },
+    {
+      "name": "Kepler-902 b",
+      "mass": 6.99,
+      "radius": 1.784,
+      "speed": 57.21605647805291,
+      "color": "#8B4513",
+      "real_data": {
+        "name": "Kepler-902 b",
+        "period_days": 40.1099547,
+        "semimajor_au": 0.223,
+        "mass_earth": 6.99,
+        "radius_earth": 2.54
+      }
+    },
+    {
+      "name": "Kepler-907 b",
+      "mass": 1.87,
+      "radius": 0.98,
+      "speed": 144.6427499655158,
+      "color": "#CD853F",
+      "real_data": {
+        "name": "Kepler-907 b",
+        "period_days": 15.86621821,
+        "semimajor_au": 0.1225,
+        "mass_earth": 1.87,
+        "radius_earth": 1.2
+      }
+    },
+    {
+      "name": "Kepler-901 b",
+      "mass": 2.45,
+      "radius": 0.3024,
+      "speed": 652.4341410072889,
+      "color": "#4169E1",
+      "real_data": {
+        "name": "Kepler-901 b",
+        "period_days": 3.517494394,
+        "semimajor_au": 0.0378,
+        "mass_earth": 2.45,
+        "radius_earth": 1.37
+      }
+    },
+    {
+      "name": "Kepler-900 b",
+      "mass": 4.98,
+      "radius": 0.5432,
+      "speed": 328.25520439011143,
+      "color": "#DC143C",
+      "real_data": {
+        "name": "Kepler-900 b",
+        "period_days": 6.9913086,
+        "semimajor_au": 0.0679,
+        "mass_earth": 4.98,
+        "radius_earth": 2.08
+      }
+    },
+    {
+      "name": "Kepler-903 b",
+      "mass": 4.7,
+      "radius": 0.72648,
+      "speed": 221.716159072553,
+      "color": "#FFD700",
+      "real_data": {
+        "name": "Kepler-903 b",
+        "period_days": 10.3507721,
+        "semimajor_au": 0.09081,
+        "mass_earth": 4.7,
+        "radius_earth": 2.01
+      }
+    },
+    {
+      "name": "Kepler-904 b",
+      "mass": 3.78,
+      "radius": 0.3336,
+      "speed": 759.4920929262715,
+      "color": "#00CED1",
+      "real_data": {
+        "name": "Kepler-904 b",
+        "period_days": 3.021668632,
+        "semimajor_au": 0.0417,
+        "mass_earth": 3.78,
+        "radius_earth": 1.77
+      }
+    },
+    {
+      "name": "Kepler-906 b",
+      "mass": 5.1,
+      "radius": 1.78904,
+      "speed": 55.03701773553135,
+      "color": "#FF69B4",
+      "real_data": {
+        "name": "Kepler-906 b",
+        "period_days": 41.6979976,
+        "semimajor_au": 0.22363,
+        "mass_earth": 5.1,
+        "radius_earth": 2.11
+      }
+    },
+    {
+      "name": "Kepler-903 c",
+      "mass": 6.94,
+      "radius": 2.41992,
+      "speed": 36.47217545861231,
+      "color": "#32CD32",
+      "real_data": {
+        "name": "Kepler-903 c",
+        "period_days": 62.9228557,
+        "semimajor_au": 0.30249,
+        "mass_earth": 6.94,
+        "radius_earth": 2.53
+      }
+    },
+    {
+      "name": "Kepler-908 b",
+      "mass": 1.98,
+      "radius": 0.20208,
+      "speed": 1711.8736147332065,
+      "color": "#8B4513",
+      "real_data": {
+        "name": "Kepler-908 b",
+        "period_days": 1.340597468,
+        "semimajor_au": 0.02526,
+        "mass_earth": 1.98,
+        "radius_earth": 1.22
+      }
+    },
+    {
+      "name": "Kepler-909 b",
+      "mass": 2.76,
+      "radius": 0.94984,
+      "speed": 164.7132262242092,
+      "color": "#CD853F",
+      "real_data": {
+        "name": "Kepler-909 b",
+        "period_days": 13.93290318,
+        "semimajor_au": 0.11873,
+        "mass_earth": 2.76,
+        "radius_earth": 1.47
+      }
+    },
+    {
+      "name": "Kepler-905 b",
+      "mass": 2.57,
+      "radius": 0.45512,
+      "speed": 451.5144372774834,
+      "color": "#4169E1",
+      "real_data": {
+        "name": "Kepler-905 b",
+        "period_days": 5.082746517,
+        "semimajor_au": 0.05689,
+        "mass_earth": 2.57,
+        "radius_earth": 1.41
+      }
+    }
+  ],
+  "probes": [
+    {
+      "position": [
+        32,
+        32,
+        0
+      ],
+      "name": "Center"
+    }
+  ],
+  "output": {
+    "export_data": true,
+    "show_diagnostics": false,
+    "update_interval": 30
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Quick Test",
+  "description": "Fast validation run",
+  "simulation": {
+    "resolution": 32,
+    "dt": 0.032,
+    "total_frames": 100,
+    "num_test_particles": 4
+  },
+  "probes": [
+    {"position": [16, 16, 0], "name": "Center"}
+  ],
+  "output": {
+    "export_data": true,
+    "show_diagnostics": false,
+    "update_interval": 10
+  }
+}

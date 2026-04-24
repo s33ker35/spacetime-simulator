@@ -1,0 +1,192 @@
+{
+  "name": "TRAPPIST-1 (Real Data)",
+  "description": "Real exoplanet system from NASA archive: 7 planets",
+  "data_source": "NASA Exoplanet Archive",
+  "citation": "https://exoplanetarchive.ipac.caltech.edu",
+  "simulation": {
+    "resolution": 64,
+    "dt": 0.016,
+    "total_frames": 600,
+    "num_test_particles": 4
+  },
+  "real_system": {
+    "name": "TRAPPIST-1",
+    "star": {
+      "mass": 0.0898,
+      "radius": 0.1192
+    },
+    "planets": [
+      {
+        "name": "TRAPPIST-1 c",
+        "period_days": 2.421937,
+        "semimajor_au": 0.0158,
+        "mass_earth": 1.308,
+        "radius_earth": 1.097
+      },
+      {
+        "name": "TRAPPIST-1 b",
+        "period_days": 1.510826,
+        "semimajor_au": 0.01154,
+        "mass_earth": 1.374,
+        "radius_earth": 1.116
+      },
+      {
+        "name": "TRAPPIST-1 d",
+        "period_days": 4.049219,
+        "semimajor_au": 0.02227,
+        "mass_earth": 0.388,
+        "radius_earth": 0.788
+      },
+      {
+        "name": "TRAPPIST-1 f",
+        "period_days": 9.20754,
+        "semimajor_au": 0.03849,
+        "mass_earth": 1.039,
+        "radius_earth": 1.045
+      },
+      {
+        "name": "TRAPPIST-1 h",
+        "period_days": 18.772866,
+        "semimajor_au": 0.06189,
+        "mass_earth": 0.326,
+        "radius_earth": 0.755
+      },
+      {
+        "name": "TRAPPIST-1 e",
+        "period_days": 6.101013,
+        "semimajor_au": 0.02925,
+        "mass_earth": 0.692,
+        "radius_earth": 0.92
+      },
+      {
+        "name": "TRAPPIST-1 g",
+        "period_days": 12.352446,
+        "semimajor_au": 0.04683,
+        "mass_earth": 1.321,
+        "radius_earth": 1.129
+      }
+    ]
+  },
+  "sim_bodies": [
+    {
+      "name": "TRAPPIST-1 (Star)",
+      "mass": 0.0898,
+      "radius": 0,
+      "speed": 0,
+      "color": "yellow"
+    },
+    {
+      "name": "TRAPPIST-1 c",
+      "mass": 1.308,
+      "radius": 0.1264,
+      "speed": 947.561160115785,
+      "color": "#8B4513",
+      "real_data": {
+        "name": "TRAPPIST-1 c",
+        "period_days": 2.421937,
+        "semimajor_au": 0.0158,
+        "mass_earth": 1.308,
+        "radius_earth": 1.097
+      }
+    },
+    {
+      "name": "TRAPPIST-1 b",
+      "mass": 1.374,
+      "radius": 0.09232,
+      "speed": 1518.9925467574321,
+      "color": "#CD853F",
+      "real_data": {
+        "name": "TRAPPIST-1 b",
+        "period_days": 1.510826,
+        "semimajor_au": 0.01154,
+        "mass_earth": 1.374,
+        "radius_earth": 1.116
+      }
+    },
+    {
+      "name": "TRAPPIST-1 d",
+      "mass": 0.388,
+      "radius": 0.17816,
+      "speed": 566.7595241075734,
+      "color": "#4169E1",
+      "real_data": {
+        "name": "TRAPPIST-1 d",
+        "period_days": 4.049219,
+        "semimajor_au": 0.02227,
+        "mass_earth": 0.388,
+        "radius_earth": 0.788
+      }
+    },
+    {
+      "name": "TRAPPIST-1 f",
+      "mass": 1.039,
+      "radius": 0.30792,
+      "speed": 249.24501370043942,
+      "color": "#DC143C",
+      "real_data": {
+        "name": "TRAPPIST-1 f",
+        "period_days": 9.20754,
+        "semimajor_au": 0.03849,
+        "mass_earth": 1.039,
+        "radius_earth": 1.045
+      }
+    },
+    {
+      "name": "TRAPPIST-1 h",
+      "mass": 0.326,
+      "radius": 0.49512,
+      "speed": 122.24736667525053,
+      "color": "#FFD700",
+      "real_data": {
+        "name": "TRAPPIST-1 h",
+        "period_days": 18.772866,
+        "semimajor_au": 0.06189,
+        "mass_earth": 0.326,
+        "radius_earth": 0.755
+      }
+    },
+    {
+      "name": "TRAPPIST-1 e",
+      "mass": 0.692,
+      "radius": 0.234,
+      "speed": 376.1561290637053,
+      "color": "#00CED1",
+      "real_data": {
+        "name": "TRAPPIST-1 e",
+        "period_days": 6.101013,
+        "semimajor_au": 0.02925,
+        "mass_earth": 0.692,
+        "radius_earth": 0.92
+      }
+    },
+    {
+      "name": "TRAPPIST-1 g",
+      "mass": 1.321,
+      "radius": 0.37464,
+      "speed": 185.78777300037126,
+      "color": "#FF69B4",
+      "real_data": {
+        "name": "TRAPPIST-1 g",
+        "period_days": 12.352446,
+        "semimajor_au": 0.04683,
+        "mass_earth": 1.321,
+        "radius_earth": 1.129
+      }
+    }
+  ],
+  "probes": [
+    {
+      "position": [
+        32,
+        32,
+        0
+      ],
+      "name": "Center"
+    }
+  ],
+  "output": {
+    "export_data": true,
+    "show_diagnostics": false,
+    "update_interval": 30
+  }
+}
